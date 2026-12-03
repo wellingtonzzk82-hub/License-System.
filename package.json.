@@ -1,0 +1,10 @@
+{
+  "name": "license-system",
+  "version": "1.0.0",
+  "private": true,
+  "main": "api/index.js",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "express": "^5.1.0"
+  }
+}
